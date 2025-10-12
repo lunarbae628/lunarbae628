@@ -9,7 +9,7 @@
 #####  📊 GitHub Stats
 <p align="left">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=lunarbae628&show_icons=true&theme=transparent" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lunarbae628&layout=compact" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lunarbae628&layout=compact&exclude_repo=Docsa_FE" />
 </p>
 
 #####  📚 Education
