@@ -6,17 +6,10 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/>
 </p>
 
-#####  📊 GitHub Stats
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lunarbae628&show_icons=true&theme=transparent" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lunarbae628&layout=compact&exclude_repo=Docsa_FE" />
-</p>
-
 #####  📚 Education
 
  - **Coventry University** — B.Sc. Cyber Security (2019 - 2022)
  - **프로그래머스 데브코스** - 클라우드 기반 백엔드 엔지니어링(5기) (2025.03 - 2025.08)
-
 
 ##### 🔗  More about me
 <p align="left">
